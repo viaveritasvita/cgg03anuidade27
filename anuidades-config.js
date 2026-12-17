@@ -51,7 +51,7 @@ const ANUIDADES_CONFIG = {
       },
       tesoureiro: {
         nome: 'Roni Alex Silva Schu',     // aparece na assinatura da mensagem
-        whatsapp: 'COLE_WHATSAPP',        // 55 + DDD + número, só dígitos
+        whatsapp: '5566999050812',       // 55 + DDD + número, só dígitos
       },
       /* Uma entrada por cobrança (a "Referência" da planilha).
          Para uma nova chamada de capital, acrescente outra entrada com
