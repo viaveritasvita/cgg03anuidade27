@@ -50,4 +50,4 @@ Painel, senha, "Cobrar todos em aberto", depois "Abrir o próximo no WhatsApp" u
 - Carga pelo `instalar`, rodado pelo Rogério em 17/12/2026: 41 Companheiros, R$ 100, em aberto. O Carga.gs saiu do script e foi para `_lixeira\anuidades27_carga_gs`.
 - Pix: chave aleatória de Antônio Rodrigo Soares (Banco Inter). Mensagem assinada pelo Tesoureiro Roni Alex Silva Schu (Rogério, 17/12/2026).
 - Senha do painel: só em `_tmp\anuidades27_planilhas\SENHAS_PAINEL.txt` e no script.
-- Falta: WhatsApp do Tesoureiro no config (sem ele, o botão de mandar comprovante não aparece).
+- WhatsApp do Tesoureiro no config em 17/12/2026, com OK do Rogério (número do contato no WhatsApp); botão de comprovante ativo.
