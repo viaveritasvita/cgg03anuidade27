@@ -41,3 +41,13 @@ Painel, senha, "Cobrar todos em aberto", depois "Abrir o próximo no WhatsApp" u
 - Cada entrada grava na planilha: Último acesso em, Acessos, Entrou por (Nome ou Link). No painel aparece "acessou dd/mm pelo nome" ou "não acessou".
 - Painel: botão "Relatório para o grupo" copia a lista de quem pagou, por nome, e o resto em números.
 - Planilha já existente: rodar Anuidades > Configurar abas de novo para criar as 3 colunas novas.
+
+## No ar (17/12/2026)
+
+- Publicado com OK do Rogério (16/12/2026): `https://cgg03.vvv.app.br/anuidade/` e `https://cgg03.viaveritasvita.org/anuidade/` (GitHub Pages do repositório viaveritasvita `cgg03anuidade27`, servido pelo proxy `SITE_EXTERNO` do portal VVV, Worker versão fa0f6d98).
+- Planilha no Google do Rogério: https://docs.google.com/spreadsheets/d/1uOPF50LCRidEXfXNSKllKqAw2wbfqgxy2s4LasWkEng/edit
+- Apps Script: https://script.google.com/d/1Ds0Zs3M-4fLY2LMsbBRcSa-RpRSfS-yzijXQJSkrCL20-1NHuUHgGRyi/edit (projeto local em `_tmp\anuidades27_planilhas\cgg03`, enviado com `clasp push -f`). Implantação `AKfycbyux1vTXl-bCWL73vEcCZhyCGyCECpEdZ0cahjZWuaoFpLubPyJfGlE14-regxrELqu`, versão 1. Mudou o Code.gs: `clasp push -f` e nova versão na mesma implantação.
+- Carga pelo `instalar`, rodado pelo Rogério em 17/12/2026: 41 Companheiros, R$ 100, em aberto. O Carga.gs saiu do script e foi para `_lixeira\anuidades27_carga_gs`.
+- Pix: chave aleatória de Antônio Rodrigo Soares (Banco Inter). Mensagem assinada pelo Tesoureiro Roni Alex Silva Schu (Rogério, 17/12/2026).
+- Senha do painel: só em `_tmp\anuidades27_planilhas\SENHAS_PAINEL.txt` e no script.
+- Falta: WhatsApp do Tesoureiro no config (sem ele, o botão de mandar comprovante não aparece).
