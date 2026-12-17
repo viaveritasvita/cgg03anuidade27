@@ -50,7 +50,7 @@ const ANUIDADES_CONFIG = {
         titular: 'ANTONIO RODRIGO SOARES',  // como aparece em "Favorecido"
       },
       tesoureiro: {
-        nome: 'COLE_NOME_DO_TESOUREIRO',  // ex.: "Comp. Fulano" (aparece na assinatura da mensagem)
+        nome: 'Roni Alex Silva Schu',     // aparece na assinatura da mensagem
         whatsapp: 'COLE_WHATSAPP',        // 55 + DDD + número, só dígitos
       },
       /* Uma entrada por cobrança (a "Referência" da planilha).
