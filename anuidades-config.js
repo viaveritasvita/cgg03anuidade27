@@ -63,6 +63,12 @@ const ANUIDADES_CONFIG = {
           prazo: '2026-12-31',            // AAAA-MM-DD; vencido, mostra "em atraso desde"
           texto: 'Anuidade 2027 por Companheiro, conforme deliberação do Capítulo.',
         },
+        'Anuidade 2026': {
+          valorBRL: 260,                  // R$ 100 fixos + R$ 160 extraordinária (deliberação de 11/04/2026)
+          valorExibido: 'R$ 260,00',
+          prazo: '',                      // sem data na página
+          texto: 'Anuidade 2026 (R$ 100,00 + R$ 160,00 extraordinária, deliberação de 11/04/2026) sem pagamento registrado pela Tesouraria. Se tiver dúvida, ou se já pagou e o pagamento não foi processado, fale com o Tesoureiro antes de pagar.',
+        },
       },
       /* Mensagem de cobrança do painel. Campos: {tratamento} {primeiroNome}
          {nome} {referencia} {valor} {prazo} {situacaoPrazo} {link} {codigo}
