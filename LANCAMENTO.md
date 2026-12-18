@@ -51,3 +51,4 @@ Painel, senha, "Cobrar todos em aberto", depois "Abrir o próximo no WhatsApp" u
 - Pix: chave aleatória de Antônio Rodrigo Soares (Banco Inter). Mensagem assinada pelo Tesoureiro Roni Alex Silva Schu (Rogério, 17/12/2026).
 - Senha do painel: só em `_tmp\anuidades27_planilhas\SENHAS_PAINEL.txt` e no script.
 - WhatsApp do Tesoureiro no config em 17/12/2026, com OK do Rogério (número do contato no WhatsApp); botão de comprovante ativo.
+- 18/12/2026: o site consultava o código no parâmetro `c`, reservado pelo Google no /exec (o Apps Script devolvia página de erro e o site dizia "não foi possível consultar"); passou a `cod`. doGet e doPost agora devolvem erro em JSON. Senha do painel trocada por uma simples, a pedido do Rogério (ver SENHAS_PAINEL.txt); para trocar: CHAVE_PAINEL no Code.gs, `clasp push -f` e `clasp deploy -i` com o id da implantação.
