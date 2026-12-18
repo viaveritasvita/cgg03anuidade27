@@ -61,7 +61,8 @@ const ANUIDADES_CONFIG = {
           valorBRL: 100,                  // valor do Pix em reais (null = a confirmar, sem Pix)
           valorExibido: 'R$ 100,00',      // como o valor aparece na página
           prazo: '2026-12-31',            // AAAA-MM-DD; vencido, mostra "em atraso desde"
-          texto: 'Anuidade 2027 por Companheiro, conforme deliberação do Capítulo.',
+          texto: 'Para onde vai: R$ 50,00 são a capitação anual do Companheiro ao Supremo Grande Capítulo, recolhida pelo Capítulo. Os outros R$ 50,00 ficam com o Capítulo, que deles paga ao Supremo a capitação anual do próprio Capítulo (R$ 900,00) e as suas despesas. Valores do Supremo pela Resolução nº 001/2025-2026.',
+          composicao: 'Para onde vai: R$ 50,00 são a capitação anual de cada Companheiro ao Supremo Grande Capítulo. Os outros R$ 50,00 ficam com o Capítulo, que deles paga ao Supremo a capitação anual do Capítulo (R$ 900,00) e as suas despesas.',
         },
         'Anuidade 2026': {
           valorBRL: 260,                  // R$ 100 fixos + R$ 160 extraordinária (deliberação de 11/04/2026)
@@ -77,6 +78,7 @@ const ANUIDADES_CONFIG = {
       mensagem:
         'Prezado {tratamento} {primeiroNome},\n\n'
         + 'Saudações fraternas. Consta em aberto a sua {referencia} no {oficina}, no valor de {valor} ({situacaoPrazo}).\n\n'
+        + '{composicao}'
         + 'Para pagar por Pix, use o seu link pessoal:\n{link}\n\n'
         + 'Se já pagou, desconsidere esta mensagem ou envie o comprovante pelo mesmo link.\n\n'
         + 'Fraternalmente,\n{assinatura}',
